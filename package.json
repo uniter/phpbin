@@ -1,0 +1,53 @@
+{
+  "version": "0.1.0",
+  "name": "phpbin",
+  "description": "Uniter CLI binary for executing PHP scripts",
+  "keywords": [
+    "php",
+    "uniter"
+  ],
+  "homepage": "https://github.com/uniter/phpbin",
+  "author": "Dan Phillimore <dan@ovms.co>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uniter/phpbin.git"
+  },
+  "bugs": {
+    "email": "dan@ovms.co",
+    "url": "https://github.com/uniter/phpbin/issues"
+  },
+  "main": "index",
+  "bin": {
+    "phpbin": "bin/phpbin.js"
+  },
+  "scripts": {
+    "jshint": "jshint .",
+    "mocha": "mocha -r mocha-bootstrap --recursive test/integration/",
+    "test": "npm run jshint && npm run mocha"
+  },
+  "dependencies": {
+    "dotphp": "^3.10.0",
+    "js-beautify": "^1.15.4",
+    "minimist": "^1.2.8",
+    "phpcommon": "^2.0.3",
+    "phptoast": "^9.4.1"
+  },
+  "devDependencies": {
+    "chai": "^4.3.10",
+    "chai-as-promised": "^7.1.1",
+    "jshint": "^2.13.6",
+    "mocha": "^12.0.3",
+    "mocha-bootstrap": "^1.1.1",
+    "sinon": "^17.0.1",
+    "sinon-chai": "^3.7.0"
+  },
+  "overrides": {
+    "mocha-bootstrap": {
+      "mocha": "^12.0.3"
+    }
+  },
+  "engines": {
+    "node": ">=8"
+  },
+  "license": "MIT"
+}
