@@ -26,7 +26,7 @@
     "test": "npm run jshint && npm run mocha"
   },
   "dependencies": {
-    "dotphp": "^3.10.0",
+    "dotphp": "^4.0.0",
     "js-beautify": "^1.15.4",
     "minimist": "^1.2.8",
     "phpcommon": "^2.0.3",
